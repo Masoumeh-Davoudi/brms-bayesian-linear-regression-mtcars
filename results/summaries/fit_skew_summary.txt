@@ -1,0 +1,23 @@
+ Family: skew_normal 
+  Links: mu = identity 
+Formula: mpg ~ wt * am + hp 
+   Data: mtcars (Number of observations: 32) 
+  Draws: 4 chains, each with iter = 2000; warmup = 1000; thin = 1;
+         total post-warmup draws = 4000
+
+Regression Coefficients:
+            Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
+Intercept      31.26      2.46    26.71    36.50 1.00     2264     1923
+wt             -2.71      0.74    -4.28    -1.36 1.00     2105     2104
+amManual       11.37      4.03     3.03    18.87 1.00     1690     1579
+hp             -0.02      0.01    -0.04    -0.01 1.00     2012     2024
+wt:amManual    -3.61      1.46    -6.38    -0.69 1.00     1742     1744
+
+Further Distributional Parameters:
+      Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
+sigma     2.37      0.35     1.81     3.19 1.00     2157     2317
+alpha     4.44      2.43    -0.34     9.56 1.00     2402     1706
+
+Draws were sampled using sampling(NUTS). For each parameter, Bulk_ESS
+and Tail_ESS are effective sample size measures, and Rhat is the potential
+scale reduction factor on split chains (at convergence, Rhat = 1).
