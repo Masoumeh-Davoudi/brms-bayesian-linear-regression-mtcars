@@ -1,6 +1,6 @@
 # Bayesian Linear Regression with brms (mtcars)
 
-This repository demonstrates a full Bayesian regression workflow in R
+This repository demonstrates a  Bayesian regression workflow in R
 using the `brms` package on the classic `mtcars` dataset.
 
 ## Models
